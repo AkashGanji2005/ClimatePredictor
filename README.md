@@ -17,12 +17,12 @@ A comprehensive climate risk assessment platform that provides flood and heat ri
 ```
 ┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
 │   React UI      │    │   FastAPI API    │    │   PostgreSQL    │
-│   (Port 3000)   │◄──►│   (Port 8000)    │◄──►│   + PostGIS     │
+│                 │◄──►│                  │◄──►│   + PostGIS     │
 └─────────────────┘    └──────────────────┘    └─────────────────┘
                                 │
                        ┌────────▼──────────┐
                        │     MinIO S3      │
-                       │   (Port 9000)     │
+                       │                   │
                        └───────────────────┘
                                 ▲
                        ┌────────┴──────────┐
